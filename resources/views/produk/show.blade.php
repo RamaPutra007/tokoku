@@ -5,6 +5,19 @@
 @section('konten')
 
 <h2>Detail Produk</h2>
+<hr>
+
+<h3>Produk Terkait</h3>
+
+@forelse($terkait as $p)
+
+<x-kartu-produk :produk="$p"/>
+
+@empty
+
+<p>Tidak ada produk terkait.</p>
+
+@endforelse
 
 <p>Nama : {{ $produk['nama'] }}</p>
 

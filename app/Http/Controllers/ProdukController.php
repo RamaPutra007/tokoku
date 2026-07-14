@@ -35,19 +35,27 @@ class ProdukController extends Controller
             'unggulan' => false
         ]
     ];
+
     public function index()
     {
         return view('produk.index', [
             'produk' => $this->produk
         ]);
     }
+
     public function show(string $id)
     {
         if (!isset($this->produk[$id])) {
             abort(404);
         }
-        return view('produk.show', [
-            'produk' => $this->produk[$id]
-        ]);
+
+        $produk = $this->produk[$id];
+
+        $terkait = array_filter($this->produk, function ($p) use ($produk) {
+            return $p['kategori'] == $produk['kategori']
+                && $p['id'] != $produk['id'];
+        });
+
+        return view('produk.show', compact('produk', 'terkait'));
     }
 }
