@@ -1,16 +1,8 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <title>Profil Toko</title>
-</head>
-<body>
-
-    <h1>Profil Toko</h1>
-
-    <p><strong>Nama Toko:</strong> Tokoku</p>
-    <p><strong>Alamat:</strong> Jl. Perintis Kemerdekaan No. 10, Makassar</p>
-    <p><strong>Developer:</strong> Rama Putra</p>
-
-</body>
-</html>
+@extends('layouts.app')
+@section('judul','Tentang Kami')
+@section('konten')
+    <h2>Profil Toko</h2>
+    <p>nama toko : Tokoku</p>
+    <p>alamat : Jl. Perintis Kemerdekaan No. 10, Makassar</p>
+    <p>developer : Rama Putra</p>
+@endsection

@@ -10,20 +10,29 @@ class ProdukController extends Controller
         1 => [
             'id' => 1,
             'nama' => 'Asus Laptop',
+            'kategori' => 'Laptop',
             'harga' => 10000,
-            'deskripsi' => 'Deskripsi produk 1'
+            'deskripsi' => 'Deskripsi produk 1',
+            'stok' => 10,
+            'unggulan' => true
         ],
         2 => [
             'id' => 2,
             'nama' => 'Logitech Mouse',
+            'kategori' => 'Aksesoris',
             'harga' => 20000,
-            'deskripsi' => 'Deskripsi produk 2'
+            'deskripsi' => 'Deskripsi produk 2',
+            'stok' => 5,
+            'unggulan' => true
         ],
         3 => [
             'id' => 3,
             'nama' => 'Logitech Keyboard',
+            'kategori' => 'Keyboard',
             'harga' => 30000,
-            'deskripsi' => 'Deskripsi produk 3'
+            'deskripsi' => 'Deskripsi produk 3',
+            'stok' => 1,
+            'unggulan' => false
         ]
     ];
     public function index()
